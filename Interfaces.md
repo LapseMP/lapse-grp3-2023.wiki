@@ -1,0 +1,39 @@
+
+***
+Posts
+```
+export interface IPosts {
+  posts?: IPost[] | null | undefined;
+}
+```
+
+***
+Post
+```
+export interface IPost {
+  postID: string;
+  createdBy: string;
+  ownedBy: string | null | undefined;
+  createdAt?: Timestamp | null | undefined;
+  content?: String | null | undefined;
+  hashtag?: Hashtag | null |undefined;
+  caption? : String | null | undefined;
+  totalTime? : int | null | undefined
+  ownerGainedTime?: int | null | undefined
+  listing? : int | null. | undefined
+}
+```
+
+***
+Hashtag Enum
+```
+export enum Hashtag {
+  NATURE = '#nature',
+  FUNNY = '#funny',
+  OPINION = '#opinion',
+  MUSIC = '#music',
+  SPORTS = '#sports',
+  FOOD = '#food',
+}
+```
+
