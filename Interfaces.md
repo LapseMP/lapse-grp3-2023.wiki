@@ -18,9 +18,9 @@ export interface IPost {
   content?: String | null | undefined;
   hashtag?: Hashtag | null |undefined;
   caption? : String | null | undefined;
-  totalTime? : int | null | undefined
-  ownerGainedTime?: int | null | undefined
-  listing? : int | null. | undefined
+  totalTime? : number | null | undefined
+  ownerGainedTime?: number | null | undefined
+  listing? : number | null | undefined
 }
 ```
 
