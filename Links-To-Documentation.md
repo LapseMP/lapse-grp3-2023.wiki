@@ -12,7 +12,7 @@
 
 ### Link to Sprint Meetings
 
-> 1. Sprint 1. Review:
+> Sprint 1 Review:
    - [Review With Arne](https://docs.google.com/document/d/1Md8VW1Clsl52nKa0miJfBo-pFiY3FG-pkidwdY7GlNU/edit)
    - [Review 1 With Liam](https://docs.google.com/document/d/1zYudbS-eO6qQBgslKn8hMnHg2sA09_sc9ztZKXgTWYw/edit)
    - [Review 2 With Liam](https://docs.google.com/document/d/1GgG9_8AvXk50zSeEaF-E7MqgFsQSnyVdRCTckFv_NiE/edit)
