@@ -3,15 +3,15 @@
 
 ## Our Team
 
-> Project Manager: Inge 
-> Business Analyst: Daniel 
-> Designer: Chris L
-> UI Engineers:  Ronin / Julian 
-> Integration Engineers: Paul / Priyul / Lesedi
-> Service Engineers:  Mark / Triumph
-> Data Engineer: Chris M
-> Tester: Janco
-> DevOps: Stefan
+* > Project Manager: Inge 
+* > Business Analyst: Daniel 
+* > Designer: Chris L
+* > UI Engineers:  Ronin / Julian 
+* > Integration Engineers: Paul / Priyul / Lesedi
+* > Service Engineers:  Mark / Triumph
+* > Data Engineer: Chris M
+* > Tester: Janco
+* > DevOps: Stefan
 
 ***
 
