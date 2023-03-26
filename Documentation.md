@@ -42,6 +42,8 @@ The scope of this project includes developing a software application using Angul
 
 ## User Characteristics
 
+_Note that all users will be public in the first iteration of the project_
+
 The users of the social media application can be classified into two categories, namely:
 
 1. Private Profile Users 
@@ -122,6 +124,38 @@ In the context of this app, it would be as follows:
 * Users will be able to purchase other posts on the app with their minute balance, which will transfer ownership and give them any kickback from the interaction.
 * Users will be charged a flat amount to create content to ensure that posts are not spammed and to incentivise quality content creation.
 
+***
+
+## Our Features
+
+> ### Users can create content:
+* Upload a photo
+* Write a caption
+
+> ### Users can view their own Profile:
+* Containing their profile information
+* Containing all the posts they created and own
+
+> ### Users can view their Portfolio:
+* Focused on showing users the return on investment per post
+* All posts users own are displayed
+
+> ### Following Feed (Home page)
+* Users can view posts of users whom they follow
+* Posts will be updated in real-time
+* All interactions with posts are real-time
+
+> ### Trending Feed (Home page)
+* Users can view posts that are currently trending
+* Posts will not be updated in real-time, but retrieved based on conditions to be trending
+* All interactions with posts are real-time
+
+> ### Search Feature
+* Users can search for posts using:
+  * Hashtags (predefined list)
+  * Usernames
+* Posts will be updated in real-time
+* All interactions with posts are real-time
 
 ***
 
