@@ -42,49 +42,39 @@ export enum Hashtag {
 ***
 Create Post
 ```
-**Request**
-ICreatePostRequest { post : IPost }
+Request : ICreatePostRequest { post : IPost }
 
-**Response**
-ICreatePostResponse { post : IPost }
+Response : ICreatePostResponse { post : IPost }
 ```
 
 ***
 Like Post
 ```
-*Request*
-ILikePostRequest { post : IPost }
+Request : ILikePostRequest { post : IPost }
 
-*Response*
-ILikePostResponse { post : IPost }
+Response : ILikePostResponse { post : IPost }
 ```
 
 ***
 Buy Post
 ```
-**Request**
-IBuyPostRequest { post : IPost }
+Request : IBuyPostRequest { post : IPost }
 
-**Response**
-IBuyPostResponse { post : IPost }
+Response : IBuyPostResponse { post : IPost }
 ```
 
 ***
 Get Post
 ```
-**Request**
-IGetPostRequest { post : IPost }
+Request : IGetPostRequest { post : IPost }
 
-**Response**
-IGetResponse { post : IPost }
+Response : IGetResponse { post : IPost }
 ```
 
 ***
 Comment on Post
 ```
-**Request**
-ICommentOnPostRequest { comment : IComment }
+Request : ICommentOnPostRequest { comment : IComment }
 
-**Response**
-ICommentOnPostResponse { comment : IComment }
+Response : ICommentOnPostResponse { comment : IComment }
 ```
