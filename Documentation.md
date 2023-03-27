@@ -232,23 +232,23 @@ In the context of this app, it would be as follows:
 > ### Use Case Diagrams
 
 * Authentication Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065080-ab46052c-fe3a-4a16-9455-a0b1157013da.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065080-ab46052c-fe3a-4a16-9455-a0b1157013da.png)
 
 * Profile Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065196-50063401-20b1-4935-bd43-ce05934748e3.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065196-50063401-20b1-4935-bd43-ce05934748e3.png)
 
 * Posting Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065576-365363fa-c426-42a5-ba09-0a709ec6a32f.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065576-365363fa-c426-42a5-ba09-0a709ec6a32f.png)
 
 * Feed Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065370-7a5fb4ed-2216-4058-bba6-d54f3e89d72d.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065370-7a5fb4ed-2216-4058-bba6-d54f3e89d72d.png)
 
 * Interactions Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065841-e0238d4f-9de6-4ef9-b792-4e86f7082501.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065841-e0238d4f-9de6-4ef9-b792-4e86f7082501.png)
 
 
 * Time Subsystem
-  *![image](https://user-images.githubusercontent.com/114673615/228065516-6cf4f10f-4fad-4938-9fc7-b3f3f02f7b9f.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228065516-6cf4f10f-4fad-4938-9fc7-b3f3f02f7b9f.png)
 
 
 
