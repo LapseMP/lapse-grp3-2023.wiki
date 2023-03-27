@@ -1,4 +1,4 @@
-
+# Interfaces
 ***
 Posts
 ```
@@ -37,4 +37,13 @@ export enum Hashtag {
   OTHER = '#other',
 }
 ```
+# Request and responses
 
+***
+Create Post
+```
+**
+Request
+``
+
+```
