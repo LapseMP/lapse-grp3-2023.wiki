@@ -78,3 +78,36 @@ Request : ICommentOnPostRequest { comment : IComment }
 
 Response : ICommentOnPostResponse { comment : IComment }
 ```
+
+# Commands
+
+***
+Create Post
+```
+Command : CreatePostCommand constructor( request : ICreatePostRequest)
+```
+
+***
+Buy Post
+```
+Command : BuyPostCommand constructor( request : IBuyPostRequest)
+```
+
+***
+Like Post
+```
+Command : LikePostCommand constructor( request : ILikePostRequest)
+```
+
+***
+Comment on Post
+```
+Command : CommentOnPostCommand constructor( request : ICommentOnPostRequest)
+```
+
+***
+Get Post
+```
+Command : GetPostCommand constructor( request : IGetPostRequest),
+Command : GetPostByHashtag constructor( hashtag : Hashtag)
+```
