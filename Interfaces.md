@@ -52,10 +52,10 @@ ICreatePostResponse { post : IPost }
 ***
 Like Post
 ```
-**Request**
+*Request*
 ILikePostRequest { post : IPost }
 
-**Response**
+*Response*
 ILikePostResponse { post : IPost }
 ```
 
