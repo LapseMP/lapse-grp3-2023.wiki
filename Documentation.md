@@ -235,16 +235,19 @@ In the context of this app, it would be as follows:
   * ![image](https://user-images.githubusercontent.com/114673615/228065080-ab46052c-fe3a-4a16-9455-a0b1157013da.png)
 
 * Profile Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065196-50063401-20b1-4935-bd43-ce05934748e3.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228067577-314d6d55-f814-4855-a105-17e08fa2d032.png)
+
 
 * Posting Subsystem
   * ![image](https://user-images.githubusercontent.com/114673615/228065576-365363fa-c426-42a5-ba09-0a709ec6a32f.png)
 
 * Feed Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065370-7a5fb4ed-2216-4058-bba6-d54f3e89d72d.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228067521-5d95f93a-3025-4a65-83f9-246b19df622a.png)
+
 
 * Interactions Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065841-e0238d4f-9de6-4ef9-b792-4e86f7082501.png)
+  * ![image](https://user-images.githubusercontent.com/114673615/228067616-cf5f8c4f-0d29-44ec-abec-2e086b3ff90e.png)
+
 
 
 * Time Subsystem
