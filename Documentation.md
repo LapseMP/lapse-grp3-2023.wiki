@@ -29,7 +29,7 @@ The high-level objectives of the platform include:
 
 7. Allow users to manage their content portfolio from which they earn time.
 
-8. Allow for personalisation including privacy of user profile and managing content that is for sale.
+8. Allow for personalisation including managing content that is for sale and dark mode.
 
 9. Enforce a high-level of security in the application to protect user information.
 
@@ -42,35 +42,21 @@ The scope of this project includes developing a software application using Angul
 
 ## User Characteristics
 
-_Note that all users will be public in the first iteration of the project_
 
-The users of the social media application can be classified into two categories, namely:
-
-1. Private Profile Users 
-2. Public Profile Users.
-
-Private Profile users are users who select the content on their profile to be visible only to pre-approved users (friends/followers). Private Profile users cannot list their content as for sale. They will interact with other users, both public and private, and investments will most likely be their primary source of time revenue.
-
-Public Profile users are users who select the content on their profile to be visible to all platform users. They are able to list their content as for sale. They will also interact with both private users whom they follow and public users. Content sales or interaction will probably be their primary source of time revenue.
+Users post content on their profile and it is visible to all platform users. They are able to list their content as for sale. They will also interact with other users by engagement on their posts or purchasing other users' posts. Content sales or interaction will be their primary source of time revenue.
 
 
 ***
 
 ## User Interaction
 
-> As a Private User:
+> As a User:
 * I can log into the platform
 * I can manage my profile settings
 * I can interact with public content - view, like and comment
-* I can interact with the private content of users I follow
-* I can share content with users who follow me
-* I can accept and reject follow requests
 * I can buy content from the marketplace
 * I can view and manage my content portfolio
 * I can post my content and categorise it using hashtags
-
-> As a Public User:
-* I can do everything a private user can do
 * The content I share is visible to all platform users
 * I can sell my content on the marketplace
 * I have full access to the marketplace. So I can buy and sell content.
@@ -91,17 +77,12 @@ The social media platform creates an economy using time as a currency.
 * The economy will allow users to spend time interacting with the content they find interesting
   * Users can like posts that they find engaging by spending time
   * Users can comment on engaging content by spending time
-  * Users can comment and like other users' comments - as soon as we do this comments become content, making a recursive type structure that may be difficult to manage… Maybe add once basic functionality is in place?
 * The economy will allow users to earn time by owning content that many users interact with
   * Users will earn time rewards when the content they own is liked
   * Users will earn time when the content they own is commented on
 * The economy will allow users to earn time by creating content that other users want to invest in
-  * Users can list their content as for sale on the marketplace where other users can invest
+  * Users can list their content as for sale on the marketplace where other users can purchase their posts
   * Users set a base price for the content they listed
-* The economy will enforce increased tax as user time balance increases to discourage users from earning time but not spending it through interaction.
-  * Base tax percentage for any user above the tax bracket
-* Commission will be paid to the platform during transactions to recycle time back into the platform economy - we can make this equal exchange, but then people may only like users' posts who have high time balances since it's cheaper, alternatively, the extra time can just disappear
-
 
 ***
 
@@ -118,11 +99,10 @@ In the context of this app, it would be as follows:
 * Users’ minutes will accrue in a balance that will be visible at the top right of the app.
 > ### Drain:
 * Users’ minutes will tick down in real-time whilst using the app
-* Users will be taxed on certain transactions such as bidding for other posts.
 * Users will exchange some of their minutes to posts they interact with via commenting, liking, etcetera. 
 > ### Converters:
 * Users will be able to purchase other posts on the app with their minute balance, which will transfer ownership and give them any kickback from the interaction.
-* Users will be charged a flat amount to create content to ensure that posts are not spammed and to incentivise quality content creation.
+* Users will be charged a flat amount to create content to ensure that posts are not spammed and to incentivize quality content creation.
 
 ***
 
@@ -164,17 +144,11 @@ In the context of this app, it would be as follows:
 > ### Authentication:
 * Users must be able to register an account
 * Users must be able to log into the app through their phone (or a web browser using mobile viewport for user-friendliness)
-* Users must be able to recover passwords
 
 > ### Profile:
-* Users must be able to choose either to change their privacy settings (public and private)
 * Users must be able to edit their profile eg. edit bio, profile picture
-* Users must be able to follow certain people and accept follow requests
 * Users must be able to see the posts they have created
-  * Public users must be able to list posts as for sale
-* Users must be able to see and respond to notifications:
-  * Offers on listed posts
-  * Follow requests
+  * Users must be able to list posts as for sale
 * Portfolio Management
   * Users must be able to view what is in their portfolio
   * Users must be able to view a return on investments 
@@ -187,7 +161,7 @@ In the context of this app, it would be as follows:
   * Add a hashtag to their post to categorise
     * One hashtag per post
     * Chosen from a predefined list of hashtags
-* Public users must be able to list their posts as for sale or not for sale
+* Users must be able to list their posts as for sale or not for sale
   * if for sale a user must set price
 
 
@@ -196,8 +170,6 @@ In the context of this app, it would be as follows:
   * Filter by hashtag
   * Search for a username
 * Scroll through content feed
-  * Following feed:
-    * Users who you follow
   * Trending feed
     * Posts that are currently trending
   * Search feed
@@ -221,11 +193,8 @@ In the context of this app, it would be as follows:
 * Users must be able to see their current time-balance
 * Users must be able to see the cost of their actions after interacting 
 * Users must get a time-reward for daily login
-* Users must see the amount they are taxed based on their time balance
-* Users must be able to use time to buy content:
- * Users must be able to see a hold on their account for active bids
- * Users must be able to see when their offer is accepted or rejected based on time balance
-  * Users must be able to see their time revenue based on interactions
+* Users must be able to use time to buy content
+* Users must be able to see their time revenue based on interactions
 
 ***
 
