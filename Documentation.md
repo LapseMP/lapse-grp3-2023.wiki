@@ -198,6 +198,8 @@ In the context of this app, it would be as follows:
 
 ***
 
+>### Database Entities
+
 > ### Use Case Diagrams
 
 * Authentication Subsystem
