@@ -210,7 +210,7 @@ The following details the database entities and how the data is stored in the da
 * photoURL : "image reference" -> (reference link to location in firebase storage where images are saved)
 * posts : collection -> (see below)
 
->###Posts
+>### Posts
 * postID : "unique identifying string" -> (derived from user name and an autoincremented integer)
 * content reference to image -> (reference link to image stored in firebase storage) 
 * createdBy : "userID" -> (the user that created the post)
