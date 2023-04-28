@@ -198,8 +198,9 @@ In the context of this app, it would be as follows:
 
 ***
 
->## Database Entities
+## Database Entities
 >The following details the database entities and how the data is stored in the database:
+>### User
 
 ***
 
