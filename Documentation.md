@@ -199,8 +199,15 @@ In the context of this app, it would be as follows:
 ***
 
 ## Database Entities
->The following details the database entities and how the data is stored in the database:
+The following details the database entities and how the data is stored in the database:
 >### User
+*userID : "unique identifying string" -> (auto-generated firebase string)
+*displayName : "unique string" -> (derived from the users' email address)
+*emial : "users' email address"
+*bio : "description of the user"
+*created : "dd/mm/yyyy at time" -> (timestamp of profile creation)
+*time : int -> (time balance remaining of the user)
+*photoURL : "image reference" -> (reference link to location in firebase storage where images are saved)
 
 ***
 
