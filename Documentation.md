@@ -208,6 +208,19 @@ The following details the database entities and how the data is stored in the da
 * created : "dd/mm/yyyy at time" -> (timestamp of profile creation)
 * time : int -> (time balance remaining of the user)
 * photoURL : "image reference" -> (reference link to location in firebase storage where images are saved)
+* posts : collection -> (see below)
+
+>###Posts
+* postID : "unique identifying string" -> (derived from user name and an autoincremented integer)
+* content reference to image -> (reference link to image stored in firebase storage) 
+* createdBy : "userID" -> (the user that created the post)
+* ownedBy : "userID" -> (current owner of the post)
+* createdAt : timestamp -> (date and time the post was created)
+* caption : "text" -> (caption of the post)
+* hashtag : "text" -> (hashtag of the post to categorize it)
+* likes : int -> (total likes accumulated by the post)
+* time : int -> (the amount of time the post has generated for the current owner)
+* listing : int -> (price of the post if it is for sale, otherwise is null)
 
 ***
 
