@@ -29,7 +29,7 @@ The high-level objectives of the platform include:
 
 7. Allow users to manage their content portfolio from which they earn time.
 
-8. Allow for personalisation including managing content that is for sale and dark mode.
+8. Allow for personalisation including managing content that is for sale and changing avatars
 
 9. Enforce a high-level of security in the application to protect user information.
 
@@ -43,7 +43,15 @@ The scope of this project includes developing a software application using Angul
 ## User Characteristics
 
 
-Users post content on their profile and it is visible to all platform users. They are able to list their content as for sale. They will also interact with other users by engagement on their posts or purchasing other users' posts. Content sales or interaction will be their primary source of time revenue.
+Users post content on their profile that is visible to all platform users. They are able to list their content as for sale. They will also interact with other users by engaging on their posts or purchasing other users' posts. Content sales or interaction will be their source of time revenue.
+
+Users can be sub-classified loosely into creators and cultivators. Note that these aren’t formal user characteristics and that all users have equal access to the application and its features. These user characteristics refer to the anticipated type of users that will inevitably form through the design of the application.
+
+* Creators will focus on creating quality content. Content sales or interaction will probably be their primary source of time revenue.
+
+* Cultivators are those who appreciate quality content but who do not post themselves very often but are rather on the lookout for posts that are for sale with potential. Investments will most likely be their primary source of time revenue.
+
+* Users may also choose to interact with the application in a manner that combines creation and cultivation. 
 
 
 ***
@@ -51,16 +59,16 @@ Users post content on their profile and it is visible to all platform users. The
 ## User Interaction
 
 > As a User:
-* I can log into the platform
-* I can manage my profile settings
-* I can interact with public content - view, like and comment
+* I can log into the platform or register for the platform
+* I can change my avatar
+* I can interact with content - view, buy and like 
 * I can buy content from the marketplace
 * I can view and manage my content portfolio
+* I can view the posts I created in my profile 
 * I can post my content and categorise it using hashtags
 * The content I share is visible to all platform users
-* I can sell my content on the marketplace
+* I can sell my content on the marketplace by listing it with a price during post creation
 * I have full access to the marketplace. So I can buy and sell content.
-
 
 ***
 
@@ -76,10 +84,8 @@ The social media platform creates an economy using time as a currency.
   * Users can manage their portfolio 
 * The economy will allow users to spend time interacting with the content they find interesting
   * Users can like posts that they find engaging by spending time
-  * Users can comment on engaging content by spending time
 * The economy will allow users to earn time by owning content that many users interact with
   * Users will earn time rewards when the content they own is liked
-  * Users will earn time when the content they own is commented on
 * The economy will allow users to earn time by creating content that other users want to invest in
   * Users can list their content as for sale on the marketplace where other users can purchase their posts
   * Users set a base price for the content they listed
@@ -98,8 +104,8 @@ In the context of this app, it would be as follows:
 > ### Inventory:
 * Users’ minutes will accrue in a balance that will be visible at the top right of the app.
 > ### Drain:
-* Users’ minutes will tick down in real-time whilst using the app
-* Users will exchange some of their minutes to posts they interact with via commenting, liking, etcetera. 
+* Users’ minutes will tick down in real time whilst using the app
+* Users will exchange some of their minutes to posts they interact with via liking
 > ### Converters:
 * Users will be able to purchase other posts on the app with their minute balance, which will transfer ownership and give them any kickback from the interaction.
 * Users will be charged a flat amount to create content to ensure that posts are not spammed and to incentivize quality content creation.
@@ -111,24 +117,21 @@ In the context of this app, it would be as follows:
 > ### Users can create content:
 * Upload a photo
 * Write a caption
+* Classify using a hashtag
 
 > ### Users can view their own Profile:
 * Containing their profile information
-* Containing all the posts they created and own
+* Containing all the posts they created 
 
 > ### Users can view their Portfolio:
 * Focused on showing users the return on investment per post
-* All posts users own are displayed
+* All posts users own are displayed with their likes, price and creator
 
-> ### Following Feed (Home page)
-* Users can view posts of users whom they follow
+> ### Feed (Dashboard page)
+* Users can view the posts of all users 
 * Posts will be updated in real-time
-* All interactions with posts are real-time
-
-> ### Trending Feed (Home page)
-* Users can view posts that are currently trending
-* Posts will not be updated in real-time, but retrieved based on conditions to be trending
-* All interactions with posts are real-time
+* All interactions with posts affect user time in real-time
+* Users can click on a creator name and it will search for all posts owner or created by that user
 
 > ### Search Feature
 * Users can search for posts using:
@@ -146,7 +149,7 @@ In the context of this app, it would be as follows:
 * Users must be able to log into the app through their phone (or a web browser using mobile viewport for user-friendliness)
 
 > ### Profile:
-* Users must be able to edit their profile eg. edit bio, profile picture
+* Users must be able to edit their profile eg. edit bio, avatar
 * Users must be able to see the posts they have created
   * Users must be able to list posts as for sale
 * Portfolio Management
@@ -170,15 +173,12 @@ In the context of this app, it would be as follows:
   * Filter by hashtag
   * Search for a username
 * Scroll through content feed
-  * Trending feed
-    * Posts that are currently trending
-  * Search feed
-    * Posts that you filtered through search
+  * Dashboard feed
+    * View latest posts 
 * View post descriptors:
   * Creator of the post’s profile picture and username
   * Number of likes
-  * Number of comments
-  * Price if for sale
+  * Price, if for sale
   * Hashtag category
   * For sale/not for sale
   * Post’s caption
@@ -186,13 +186,11 @@ In the context of this app, it would be as follows:
 
 > ### Interactions
 * Users must be able to like posts
-* Users must be able to comment on posts
 * Users must be able to buy posts
 
 > ### Time
 * Users must be able to see their current time-balance
-* Users must be able to see the cost of their actions after interacting 
-* Users must get a time-reward for daily login
+* Users must get a time reward for daily login
 * Users must be able to use time to buy content
 * Users must be able to see their time revenue based on interactions
 
@@ -201,26 +199,30 @@ In the context of this app, it would be as follows:
 ## Database Entities
 The following details the database entities and how the data is stored in the database:
 >### User
-* userID : "unique identifying string" -> (auto-generated firebase string)
-* displayName : "unique string" -> (derived from the users' email address)
-* email : "users' email address"
-* bio : "description of the user"
-* created : "dd/mm/yyyy at time" -> (timestamp of profile creation)
-* time : int -> (time balance remaining of the user)
-* photoURL : "image reference" -> (reference link to location in firebase storage where images are saved)
-* posts : collection -> (see below)
+```
+userID : "unique identifying string" -> (auto-generated firebase string)
+displayName : "unique string" -> (derived from the users' email address)
+email : "users' email address"
+bio : "description of the user"
+created : "dd/mm/yyyy at time" -> (timestamp of profile creation)
+time : int -> (time balance remaining of the user)
+photoURL : "image reference" -> (reference link to location in firebase storage where images are saved)
+posts : collection -> (see below)
+```
 
 >### Posts
-* postID : "unique identifying string" -> (derived from user name and an autoincremented integer)
-* content reference to image -> (reference link to image stored in firebase storage) 
-* createdBy : "userID" -> (the user that created the post)
-* ownedBy : "userID" -> (current owner of the post)
-* createdAt : timestamp -> (date and time the post was created)
-* caption : "text" -> (caption of the post)
-* hashtag : "text" -> (hashtag of the post to categorize it)
-* likes : int -> (total likes accumulated by the post)
-* time : int -> (the amount of time the post has generated for the current owner)
-* listing : int -> (price of the post if it is for sale, otherwise is null)
+```
+postID : "unique identifying string" -> (derived from user name and an autoincremented integer)
+content reference to image -> (reference link to image stored in firebase storage) 
+createdBy : "userID" -> (the user that created the post)
+ownedBy : "userID" -> (current owner of the post)
+createdAt : timestamp -> (date and time the post was created)
+caption : "text" -> (caption of the post)
+hashtag : "text" -> (hashtag of the post to categorize it)
+likes : int -> (total likes accumulated by the post)
+time : int -> (the amount of time the post has generated for the current owner)
+listing : int -> (price of the post if it is for sale, otherwise is null)
+```
 
 ***
 
