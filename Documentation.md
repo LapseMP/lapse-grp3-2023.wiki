@@ -229,26 +229,28 @@ listing : int -> (price of the post if it is for sale, otherwise is null)
 > ### Use Case Diagrams
 
 * Authentication Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065080-ab46052c-fe3a-4a16-9455-a0b1157013da.png)
+  * <img width="228" alt="image" src="https://user-images.githubusercontent.com/114673615/235354861-05e73037-a67d-432e-a8d9-6a7cca0793ac.png">
+
 
 * Profile Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228067577-314d6d55-f814-4855-a105-17e08fa2d032.png)
-
+  * <img width="338" alt="image" src="https://user-images.githubusercontent.com/114673615/235354883-c03f1edc-b771-451f-826c-4018f215f40c.png">
 
 * Posting Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065576-365363fa-c426-42a5-ba09-0a709ec6a32f.png)
+  * <img width="257" alt="image" src="https://user-images.githubusercontent.com/114673615/235354895-f340c7ee-ec9d-4bf2-af38-ab723a871142.png">
+
 
 * Feed Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228067521-5d95f93a-3025-4a65-83f9-246b19df622a.png)
+  * <img width="302" alt="image" src="https://user-images.githubusercontent.com/114673615/235354924-14e9e0b3-8145-47cd-98aa-18602124a295.png">
 
 
 * Interactions Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228067616-cf5f8c4f-0d29-44ec-abec-2e086b3ff90e.png)
+  * <img width="199" alt="image" src="https://user-images.githubusercontent.com/114673615/235354946-1b239fec-ac3e-4317-b2b2-404e2daf14e5.png">
+
 
 
 
 * Time Subsystem
-  * ![image](https://user-images.githubusercontent.com/114673615/228065516-6cf4f10f-4fad-4938-9fc7-b3f3f02f7b9f.png)
+  * <img width="285" alt="image" src="https://user-images.githubusercontent.com/114673615/235354958-605e7d72-0717-4a5f-828e-1c89d3e269c1.png">
 
 
 
