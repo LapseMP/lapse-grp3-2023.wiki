@@ -247,10 +247,9 @@ listing : int -> (price of the post if it is for sale, otherwise is null)
   * <img width="199" alt="image" src="https://user-images.githubusercontent.com/114673615/235354946-1b239fec-ac3e-4317-b2b2-404e2daf14e5.png">
 
 
-
-
 * Time Subsystem
-  * <img width="285" alt="image" src="https://user-images.githubusercontent.com/114673615/235354958-605e7d72-0717-4a5f-828e-1c89d3e269c1.png">
+  * <img width="295" alt="image" src="https://user-images.githubusercontent.com/114673615/235355015-61589eef-d49a-4adb-8509-0a92557e095e.png">
+
 
 
 
